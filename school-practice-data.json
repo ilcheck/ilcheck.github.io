@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 05:19 HKT",
+  "generated": "2026-12-11 08:07 HKT",
   "weeks": {
     "prev": {
       "from": "2026-11-30",
@@ -4675,8 +4675,8 @@
     "current": {
       "from": "2026-12-07",
       "to": "2026-12-11",
-      "total": 517,
-      "complete": 1,
+      "total": 509,
+      "complete": 9,
       "practiceTotal": 5,
       "students": [
         {
@@ -4901,7 +4901,7 @@
           "id": 2,
           "seat": 2,
           "name": "李子琳",
-          "done": 1,
+          "done": 2,
           "total": 5
         },
         {
@@ -5387,7 +5387,7 @@
           "id": 8,
           "seat": 8,
           "name": "吳思涵",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -6566,7 +6566,7 @@
           "id": 1,
           "seat": 1,
           "name": "張曉琳",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -6647,7 +6647,7 @@
           "id": 2,
           "seat": 2,
           "name": "蔡熙彤",
-          "done": 0,
+          "done": 3,
           "total": 5
         },
         {
@@ -6755,7 +6755,7 @@
           "id": 4,
           "seat": 4,
           "name": "凌莉",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -6845,7 +6845,7 @@
           "id": 9,
           "seat": 9,
           "name": "徐丁敏",
-          "done": 3,
+          "done": 4,
           "total": 5
         },
         {
@@ -7025,7 +7025,7 @@
           "id": 1,
           "seat": 1,
           "name": "陳唯臻",
-          "done": 3,
+          "done": 5,
           "total": 5
         },
         {
@@ -7052,7 +7052,7 @@
           "id": 6,
           "seat": 6,
           "name": "江欣",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -7097,7 +7097,7 @@
           "id": 13,
           "seat": 13,
           "name": "施詩",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -7205,7 +7205,7 @@
           "id": 27,
           "seat": 27,
           "name": "嚴駿濤",
-          "done": 3,
+          "done": 5,
           "total": 5
         },
         {
@@ -7457,7 +7457,7 @@
           "id": 28,
           "seat": 28,
           "name": "胡約伯",
-          "done": 0,
+          "done": 4,
           "total": 5
         },
         {
@@ -7466,7 +7466,7 @@
           "id": 29,
           "seat": 29,
           "name": "冼嘉軒",
-          "done": 0,
+          "done": 3,
           "total": 5
         },
         {
@@ -7637,7 +7637,7 @@
           "id": 17,
           "seat": 17,
           "name": "何豐任",
-          "done": 0,
+          "done": 3,
           "total": 5
         },
         {
@@ -8114,7 +8114,7 @@
           "id": 4,
           "seat": 4,
           "name": "蔣嘉恩",
-          "done": 1,
+          "done": 5,
           "total": 5
         },
         {
@@ -8384,7 +8384,7 @@
           "id": 13,
           "seat": 13,
           "name": "洪梓瑜",
-          "done": 0,
+          "done": 3,
           "total": 5
         },
         {
