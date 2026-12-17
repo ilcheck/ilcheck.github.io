@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17 08:06 HKT",
+  "generated": "2026-12-17 13:37 HKT",
   "weeks": {
     "prev": {
       "from": "2026-12-07",
       "to": "2026-12-11",
-      "total": 356,
-      "complete": 162,
+      "total": 353,
+      "complete": 165,
       "practiceTotal": 5,
       "students": [
         {
@@ -415,6 +415,15 @@
         },
         {
           "platformClass": "1GC",
+          "schoolClass": "1A",
+          "id": 21,
+          "seat": 21,
+          "name": "莊穎桐",
+          "done": 0,
+          "total": 5
+        },
+        {
+          "platformClass": "1GC",
           "schoolClass": "1B",
           "id": 16,
           "seat": 16,
@@ -734,7 +743,7 @@
           "id": 10,
           "seat": 10,
           "name": "張淑怡",
-          "done": 2,
+          "done": 5,
           "total": 5
         },
         {
@@ -752,7 +761,7 @@
           "id": 12,
           "seat": 12,
           "name": "朱文第",
-          "done": 3,
+          "done": 5,
           "total": 5
         },
         {
@@ -2162,15 +2171,6 @@
         {
           "platformClass": "3GC",
           "schoolClass": "3C",
-          "id": 7,
-          "seat": 7,
-          "name": "羅子珊",
-          "done": 0,
-          "total": 5
-        },
-        {
-          "platformClass": "3GC",
-          "schoolClass": "3C",
           "id": 9,
           "seat": 9,
           "name": "徐丁敏",
@@ -2210,7 +2210,7 @@
           "id": 17,
           "seat": 17,
           "name": "葛天賜",
-          "done": 2,
+          "done": 3,
           "total": 5
         },
         {
@@ -2327,7 +2327,7 @@
           "id": 15,
           "seat": 15,
           "name": "陸家軒",
-          "done": 2,
+          "done": 4,
           "total": 5
         },
         {
@@ -4190,7 +4190,7 @@
           "id": 13,
           "seat": 13,
           "name": "梁樂軒",
-          "done": 0,
+          "done": 5,
           "total": 5
         },
         {
@@ -4675,8 +4675,8 @@
     "current": {
       "from": "2026-12-14",
       "to": "2026-12-18",
-      "total": 508,
-      "complete": 10,
+      "total": 504,
+      "complete": 14,
       "practiceTotal": 4,
       "students": [
         {
@@ -4919,7 +4919,7 @@
           "id": 4,
           "seat": 4,
           "name": "蘇泇澄",
-          "done": 1,
+          "done": 4,
           "total": 4
         },
         {
@@ -4928,7 +4928,7 @@
           "id": 6,
           "seat": 6,
           "name": "唐靜怡",
-          "done": 0,
+          "done": 1,
           "total": 4
         },
         {
@@ -5054,7 +5054,7 @@
           "id": 27,
           "seat": 27,
           "name": "王柏軒",
-          "done": 2,
+          "done": 3,
           "total": 4
         },
         {
@@ -5081,6 +5081,15 @@
           "id": 9,
           "seat": 9,
           "name": "鄭頌熹",
+          "done": 0,
+          "total": 4
+        },
+        {
+          "platformClass": "1GC",
+          "schoolClass": "1A",
+          "id": 21,
+          "seat": 21,
+          "name": "莊穎桐",
           "done": 0,
           "total": 4
         },
@@ -5279,7 +5288,7 @@
           "id": 24,
           "seat": 24,
           "name": "王梓浚",
-          "done": 3,
+          "done": 4,
           "total": 4
         },
         {
@@ -5423,7 +5432,7 @@
           "id": 12,
           "seat": 12,
           "name": "朱文第",
-          "done": 0,
+          "done": 1,
           "total": 4
         },
         {
@@ -5540,7 +5549,7 @@
           "id": 2,
           "seat": 2,
           "name": "黃思蕎",
-          "done": 0,
+          "done": 3,
           "total": 4
         },
         {
@@ -5981,7 +5990,7 @@
           "id": 5,
           "seat": 5,
           "name": "梁伊涵",
-          "done": 3,
+          "done": 4,
           "total": 4
         },
         {
@@ -6395,7 +6404,7 @@
           "id": 7,
           "seat": 7,
           "name": "蘇鈺清",
-          "done": 2,
+          "done": 3,
           "total": 4
         },
         {
@@ -6584,7 +6593,7 @@
           "id": 5,
           "seat": 5,
           "name": "許莎桫",
-          "done": 0,
+          "done": 4,
           "total": 4
         },
         {
@@ -6833,15 +6842,6 @@
         {
           "platformClass": "3GC",
           "schoolClass": "3C",
-          "id": 7,
-          "seat": 7,
-          "name": "羅子珊",
-          "done": 0,
-          "total": 4
-        },
-        {
-          "platformClass": "3GC",
-          "schoolClass": "3C",
           "id": 9,
           "seat": 9,
           "name": "徐丁敏",
@@ -6998,7 +6998,7 @@
           "id": 15,
           "seat": 15,
           "name": "陸家軒",
-          "done": 0,
+          "done": 1,
           "total": 4
         },
         {
@@ -8861,7 +8861,7 @@
           "id": 13,
           "seat": 13,
           "name": "梁樂軒",
-          "done": 0,
+          "done": 3,
           "total": 4
         },
         {
