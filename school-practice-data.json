@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 08:07 HKT",
+  "generated": "2026-12-18 13:37 HKT",
   "weeks": {
     "prev": {
       "from": "2026-12-07",
@@ -4675,8 +4675,8 @@
     "current": {
       "from": "2026-12-14",
       "to": "2026-12-18",
-      "total": 509,
-      "complete": 9,
+      "total": 500,
+      "complete": 18,
       "practiceTotal": 5,
       "students": [
         {
@@ -4892,7 +4892,7 @@
           "id": 1,
           "seat": 1,
           "name": "陳宥言",
-          "done": 3,
+          "done": 4,
           "total": 5
         },
         {
@@ -4919,7 +4919,7 @@
           "id": 4,
           "seat": 4,
           "name": "蘇泇澄",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -5288,7 +5288,7 @@
           "id": 24,
           "seat": 24,
           "name": "王梓浚",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -5468,7 +5468,7 @@
           "id": 16,
           "seat": 16,
           "name": "何尚謙",
-          "done": 3,
+          "done": 5,
           "total": 5
         },
         {
@@ -6179,7 +6179,7 @@
           "id": 2,
           "seat": 2,
           "name": "陳瑩雅",
-          "done": 0,
+          "done": 5,
           "total": 5
         },
         {
@@ -6197,7 +6197,7 @@
           "id": 4,
           "seat": 4,
           "name": "許傳馨",
-          "done": 2,
+          "done": 5,
           "total": 5
         },
         {
@@ -6215,7 +6215,7 @@
           "id": 6,
           "seat": 6,
           "name": "林詩晨",
-          "done": 0,
+          "done": 5,
           "total": 5
         },
         {
@@ -6224,7 +6224,7 @@
           "id": 9,
           "seat": 9,
           "name": "伍卓婷",
-          "done": 0,
+          "done": 4,
           "total": 5
         },
         {
@@ -6242,7 +6242,7 @@
           "id": 11,
           "seat": 11,
           "name": "王富睿",
-          "done": 0,
+          "done": 5,
           "total": 5
         },
         {
@@ -6368,7 +6368,7 @@
           "id": 28,
           "seat": 28,
           "name": "洪恩予",
-          "done": 4,
+          "done": 5,
           "total": 5
         },
         {
@@ -6908,7 +6908,7 @@
           "id": 24,
           "seat": 24,
           "name": "禹弘博",
-          "done": 3,
+          "done": 5,
           "total": 5
         },
         {
