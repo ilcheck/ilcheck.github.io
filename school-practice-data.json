@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21 10:15 HKT",
+  "generated": "2026-12-21 10:42 HKT",
   "weeks": {
     "prev": {
       "from": "2026-12-14",
       "to": "2026-12-18",
-      "total": 420,
-      "complete": 98,
+      "total": 418,
+      "complete": 100,
       "practiceTotal": 5,
       "students": [
         {
@@ -1301,7 +1301,7 @@
           "id": 2,
           "seat": 2,
           "name": "利璐佳",
-          "done": 3,
+          "done": 4,
           "total": 5
         },
         {
@@ -1364,7 +1364,7 @@
           "id": 14,
           "seat": 14,
           "name": "陳柏楊",
-          "done": 2,
+          "done": 5,
           "total": 5
         },
         {
@@ -2984,7 +2984,7 @@
           "id": 19,
           "seat": 19,
           "name": "江磊",
-          "done": 0,
+          "done": 5,
           "total": 5
         },
         {
@@ -4675,8 +4675,8 @@
     "current": {
       "from": "2026-12-21",
       "to": "2026-12-25",
-      "total": 499,
-      "complete": 19,
+      "total": 495,
+      "complete": 23,
       "practiceTotal": 1,
       "students": [
         {
@@ -5972,7 +5972,7 @@
           "id": 2,
           "seat": 2,
           "name": "利璐佳",
-          "done": 0,
+          "done": 1,
           "total": 1
         },
         {
@@ -5990,7 +5990,7 @@
           "id": 5,
           "seat": 5,
           "name": "梁伊涵",
-          "done": 0,
+          "done": 1,
           "total": 1
         },
         {
@@ -6035,7 +6035,7 @@
           "id": 14,
           "seat": 14,
           "name": "陳柏楊",
-          "done": 0,
+          "done": 1,
           "total": 1
         },
         {
@@ -6071,7 +6071,7 @@
           "id": 19,
           "seat": 19,
           "name": "劉駿熹",
-          "done": 0,
+          "done": 1,
           "total": 1
         },
         {
