@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21 08:07 HKT",
+  "generated": "2026-12-21 10:15 HKT",
   "weeks": {
     "prev": {
       "from": "2026-12-14",
@@ -284,7 +284,7 @@
           "id": 9,
           "seat": 9,
           "name": "陳志健",
-          "done": 0,
+          "done": 4,
           "total": 5
         },
         {
@@ -2714,7 +2714,7 @@
           "id": 19,
           "seat": 19,
           "name": "林修賢",
-          "done": 1,
+          "done": 4,
           "total": 5
         },
         {
@@ -3317,7 +3317,7 @@
           "id": 25,
           "seat": 25,
           "name": "林彦衡",
-          "done": 0,
+          "done": 3,
           "total": 5
         },
         {
@@ -3371,7 +3371,7 @@
           "id": 31,
           "seat": 31,
           "name": "楊青衡",
-          "done": 0,
+          "done": 3,
           "total": 5
         },
         {
@@ -4675,8 +4675,8 @@
     "current": {
       "from": "2026-12-21",
       "to": "2026-12-25",
-      "total": 500,
-      "complete": 18,
+      "total": 499,
+      "complete": 19,
       "practiceTotal": 1,
       "students": [
         {
@@ -5999,7 +5999,7 @@
           "id": 7,
           "seat": 7,
           "name": "鄧俙敏",
-          "done": 0,
+          "done": 1,
           "total": 1
         },
         {
